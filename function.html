@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   let name = 'raghav '
+      //   let a = 10
+      //   let b = 5
+      //   //  function create
+      //   function greeting() {
+      //     document.write('Hello <br>')
+      //     document.write('\nWelcome to my website')
+      //   }
+
+      //   function total() {
+      //     document.write('Total :- ', a + b)
+      //   }
+      //   function sub() {
+      //     document.write('Substract :- ', a - b)
+      //   }
+
+      //   function call
+      //   greeting()
+      //   total()
+      //   sub()
+
+      //  ? RETURN
+
+      // function info() {
+      //   let name = 'vivek'
+      //   let age = 25
+      //   let marks = 75
+
+      //   return name
+      // }
+      // console.log(info())
+
+      // function name(name, age) {
+      //   console.log('This is my name Function:- ', name)
+      //   console.log('Age :- ', age)
+      // }
+
+      // name('Ajay', 25)
+      // name('Vivek', 32)
+
+      function calculator(action, val1, val2) {
+        switch (action) {
+          case 'Add':
+            return val1 + val2
+            break
+
+          case 'Sub':
+            return val1 - val2
+            break
+
+          case 'Mul':
+            return val1 * val2
+            break
+          case 'Div':
+            return val1 / val2
+            break
+        }
+      }
+
+      let a = calculator('Div', 20, 4)
+      calculator('Add', 10, 20)
+      calculator('Sub', 80, 30)
+      calculator('Mul', 4, 6)
+      calculator('Mul', 10, 2)
+
+      console.log(a)
+    </script>
+  </body>
+</html>
